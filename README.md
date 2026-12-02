@@ -1,6 +1,6 @@
 <p align="center"><img src="logo.png" alt="WEF – WhatsApp Export Forensics" width="220"></p>
 
-# WEF – WhatsApp Export Forensics
+# WEF – WhatsApp Export Forensics 
 
 Programma per Windows che acquisisce e importa le chat esportate da WhatsApp (**iPhone** e **Android**, in qualsiasi lingua), ne estrae messaggi e allegati e produce documenti verificabili a uso forense, con impronte crittografiche e registro delle operazioni.
 
